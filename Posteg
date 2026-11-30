@@ -1,0 +1,7 @@
+<html>
+<body>
+<form method="get" action="http://localhost:8080/phpdemo/super1.php">
+Name: <input name="name">
+<button type="submit">Send</button> </form>
+</body>
+</html>
