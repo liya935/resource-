@@ -1,0 +1,38 @@
+<html>
+<body>
+
+<form method="post">
+    Enter Annual Income:
+    <input type="number" name="income" required>
+    <input type="submit" name="submit" value="Calculate">
+</form>
+
+<?php
+if(isset($_POST['submit']))
+{
+    $income = $_POST['income'];
+
+    if($income <= 250000)
+    {
+        $tax = 0;
+    }
+    elseif($income <= 500000)
+    {
+        $tax = $income * 5 / 100;
+    }
+    elseif($income <= 1000000)
+    {
+        $tax = $income * 20 / 100;
+    }
+    else
+    {
+        $tax = $income * 30 / 100;
+    }
+
+    echo "Annual Income: ₹" . $income . "<br>";
+    echo "Income Tax: ₹" . $tax;
+}
+?>
+
+</body>
+</html>
