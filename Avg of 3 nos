@@ -1,0 +1,31 @@
+<html>
+<body>
+
+<form method="post">
+    Enter First Number:
+    <input type="number" name="n1"><br>
+
+    Enter Second Number:
+    <input type="number" name="n2"><br>
+
+    Enter Third Number:
+    <input type="number" name="n3"><br>
+
+    <input type="submit" name="submit" value="Calculate">
+</form>
+
+<?php
+if(isset($_POST['submit']))
+{
+    $a = $_POST['n1'];
+    $b = $_POST['n2'];
+    $c = $_POST['n3'];
+
+    $avg = ($a + $b + $c) / 3;
+
+    echo "Average = $avg";
+}
+?>
+
+</body>
+</html>
